@@ -1,0 +1,454 @@
+{
+  "controls": {
+    "real": {
+      "control_key": "real",
+      "description": "(a) Real satellite image pair + 4 local patches (Cell 4)",
+      "n_samples": 200,
+      "correct": 120,
+      "accuracy": 0.6,
+      "exact_95_ci": [
+        0.5285356727970459,
+        0.6684537362643607
+      ],
+      "unparseable_count": 8,
+      "unparseable_rate": 0.04,
+      "macro_f1": 0.52824105027946,
+      "prediction_distribution": {
+        "hurricane": 61,
+        "explosion": 4,
+        "earthquake": 18,
+        "fire": 50,
+        "tornado": 24,
+        "conflict": 1,
+        "unparseable": 8,
+        "flood": 24,
+        "tsunami": 10
+      },
+      "per_class_accuracy": {
+        "earthquake": {
+          "n": 30,
+          "correct": 14,
+          "accuracy": 0.4666666666666667
+        },
+        "explosion": {
+          "n": 21,
+          "correct": 3,
+          "accuracy": 0.14285714285714285
+        },
+        "fire": {
+          "n": 27,
+          "correct": 27,
+          "accuracy": 1.0
+        },
+        "flood": {
+          "n": 25,
+          "correct": 19,
+          "accuracy": 0.76
+        },
+        "hurricane": {
+          "n": 29,
+          "correct": 26,
+          "accuracy": 0.896551724137931
+        },
+        "tornado": {
+          "n": 29,
+          "correct": 21,
+          "accuracy": 0.7241379310344828
+        },
+        "tsunami": {
+          "n": 26,
+          "correct": 10,
+          "accuracy": 0.38461538461538464
+        },
+        "volcano": {
+          "n": 13,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      }
+    },
+    "blank_gray": {
+      "control_key": "blank_gray",
+      "description": "(b) Blank uniform gray images (Cell 4 format)",
+      "n_samples": 200,
+      "correct": 55,
+      "accuracy": 0.275,
+      "exact_95_ci": [
+        0.21437741524309462,
+        0.3424254186240436
+      ],
+      "unparseable_count": 1,
+      "unparseable_rate": 0.005,
+      "macro_f1": 0.1790034941210753,
+      "prediction_distribution": {
+        "hurricane": 76,
+        "earthquake": 64,
+        "flood": 13,
+        "fire": 39,
+        "tornado": 6,
+        "tsunami": 1,
+        "unparseable": 1
+      },
+      "per_class_accuracy": {
+        "earthquake": {
+          "n": 30,
+          "correct": 20,
+          "accuracy": 0.6666666666666666
+        },
+        "explosion": {
+          "n": 21,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "fire": {
+          "n": 27,
+          "correct": 7,
+          "accuracy": 0.25925925925925924
+        },
+        "flood": {
+          "n": 25,
+          "correct": 5,
+          "accuracy": 0.2
+        },
+        "hurricane": {
+          "n": 29,
+          "correct": 21,
+          "accuracy": 0.7241379310344828
+        },
+        "tornado": {
+          "n": 29,
+          "correct": 1,
+          "accuracy": 0.034482758620689655
+        },
+        "tsunami": {
+          "n": 26,
+          "correct": 1,
+          "accuracy": 0.038461538461538464
+        },
+        "volcano": {
+          "n": 13,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      }
+    },
+    "shuffled_diff_type": {
+      "control_key": "shuffled_diff_type",
+      "description": "(c) Shuffled images from DIFFERENT disaster type and event",
+      "n_samples": 200,
+      "correct": 39,
+      "accuracy": 0.195,
+      "exact_95_ci": [
+        0.14249187477906758,
+        0.2567856875265595
+      ],
+      "unparseable_count": 11,
+      "unparseable_rate": 0.055,
+      "macro_f1": 0.14241318895979446,
+      "prediction_distribution": {
+        "hurricane": 66,
+        "fire": 48,
+        "tsunami": 8,
+        "tornado": 19,
+        "flood": 26,
+        "explosion": 2,
+        "unparseable": 11,
+        "earthquake": 19,
+        "landslide": 1
+      },
+      "per_class_accuracy": {
+        "earthquake": {
+          "n": 30,
+          "correct": 2,
+          "accuracy": 0.06666666666666667
+        },
+        "explosion": {
+          "n": 21,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "fire": {
+          "n": 27,
+          "correct": 9,
+          "accuracy": 0.3333333333333333
+        },
+        "flood": {
+          "n": 25,
+          "correct": 5,
+          "accuracy": 0.2
+        },
+        "hurricane": {
+          "n": 29,
+          "correct": 18,
+          "accuracy": 0.6206896551724138
+        },
+        "tornado": {
+          "n": 29,
+          "correct": 3,
+          "accuracy": 0.10344827586206896
+        },
+        "tsunami": {
+          "n": 26,
+          "correct": 2,
+          "accuracy": 0.07692307692307693
+        },
+        "volcano": {
+          "n": 13,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      }
+    },
+    "shuffled_same_type": {
+      "control_key": "shuffled_same_type",
+      "description": "(d) Shuffled images from SAME disaster type but different event",
+      "n_samples": 200,
+      "correct": 110,
+      "accuracy": 0.55,
+      "exact_95_ci": [
+        0.47824931099353835,
+        0.620246410021381
+      ],
+      "unparseable_count": 13,
+      "unparseable_rate": 0.065,
+      "macro_f1": 0.49906252749870916,
+      "prediction_distribution": {
+        "hurricane": 58,
+        "explosion": 3,
+        "earthquake": 18,
+        "fire": 57,
+        "tsunami": 17,
+        "flood": 21,
+        "tornado": 13,
+        "unparseable": 13
+      },
+      "per_class_accuracy": {
+        "earthquake": {
+          "n": 30,
+          "correct": 15,
+          "accuracy": 0.5
+        },
+        "explosion": {
+          "n": 21,
+          "correct": 3,
+          "accuracy": 0.14285714285714285
+        },
+        "fire": {
+          "n": 27,
+          "correct": 27,
+          "accuracy": 1.0
+        },
+        "flood": {
+          "n": 25,
+          "correct": 15,
+          "accuracy": 0.6
+        },
+        "hurricane": {
+          "n": 29,
+          "correct": 22,
+          "accuracy": 0.7586206896551724
+        },
+        "tornado": {
+          "n": 29,
+          "correct": 13,
+          "accuracy": 0.4482758620689655
+        },
+        "tsunami": {
+          "n": 26,
+          "correct": 15,
+          "accuracy": 0.5769230769230769
+        },
+        "volcano": {
+          "n": 13,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      }
+    },
+    "text_only": {
+      "control_key": "text_only",
+      "description": "(e) Text-only prompt, zero visual tokens",
+      "n_samples": 200,
+      "correct": 50,
+      "accuracy": 0.25,
+      "exact_95_ci": [
+        0.1916071696225573,
+        0.3159628333297958
+      ],
+      "unparseable_count": 1,
+      "unparseable_rate": 0.005,
+      "macro_f1": 0.15690565002260948,
+      "prediction_distribution": {
+        "hurricane": 80,
+        "earthquake": 67,
+        "flood": 13,
+        "fire": 33,
+        "tsunami": 3,
+        "tornado": 3,
+        "unparseable": 1
+      },
+      "per_class_accuracy": {
+        "earthquake": {
+          "n": 30,
+          "correct": 18,
+          "accuracy": 0.6
+        },
+        "explosion": {
+          "n": 21,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "fire": {
+          "n": 27,
+          "correct": 5,
+          "accuracy": 0.18518518518518517
+        },
+        "flood": {
+          "n": 25,
+          "correct": 5,
+          "accuracy": 0.2
+        },
+        "hurricane": {
+          "n": 29,
+          "correct": 21,
+          "accuracy": 0.7241379310344828
+        },
+        "tornado": {
+          "n": 29,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "tsunami": {
+          "n": 26,
+          "correct": 1,
+          "accuracy": 0.038461538461538464
+        },
+        "volcano": {
+          "n": 13,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      }
+    }
+  },
+  "paired_comparisons_vs_real": {
+    "blank_gray vs real": {
+      "mean_diff": -0.325,
+      "bootstrap_95_ci": [
+        -0.41,
+        -0.24
+      ],
+      "mcnemar_p": 3.61778074860062e-12
+    },
+    "shuffled_diff_type vs real": {
+      "mean_diff": -0.405,
+      "bootstrap_95_ci": [
+        -0.48,
+        -0.33
+      ],
+      "mcnemar_p": 1.6504649136152465e-19
+    },
+    "shuffled_same_type vs real": {
+      "mean_diff": -0.05,
+      "bootstrap_95_ci": [
+        -0.13,
+        0.02
+      ],
+      "mcnemar_p": 0.23704711476271959
+    },
+    "text_only vs real": {
+      "mean_diff": -0.35,
+      "bootstrap_95_ci": [
+        -0.435,
+        -0.27
+      ],
+      "mcnemar_p": 1.202072479759671e-13
+    }
+  },
+  "per_class_accuracy_real_vs_diff": {
+    "real": {
+      "earthquake": {
+        "n": 30,
+        "correct": 14,
+        "accuracy": 0.4666666666666667
+      },
+      "explosion": {
+        "n": 21,
+        "correct": 3,
+        "accuracy": 0.14285714285714285
+      },
+      "fire": {
+        "n": 27,
+        "correct": 27,
+        "accuracy": 1.0
+      },
+      "flood": {
+        "n": 25,
+        "correct": 19,
+        "accuracy": 0.76
+      },
+      "hurricane": {
+        "n": 29,
+        "correct": 26,
+        "accuracy": 0.896551724137931
+      },
+      "tornado": {
+        "n": 29,
+        "correct": 21,
+        "accuracy": 0.7241379310344828
+      },
+      "tsunami": {
+        "n": 26,
+        "correct": 10,
+        "accuracy": 0.38461538461538464
+      },
+      "volcano": {
+        "n": 13,
+        "correct": 0,
+        "accuracy": 0.0
+      }
+    },
+    "shuffled_diff_type": {
+      "earthquake": {
+        "n": 30,
+        "correct": 2,
+        "accuracy": 0.06666666666666667
+      },
+      "explosion": {
+        "n": 21,
+        "correct": 0,
+        "accuracy": 0.0
+      },
+      "fire": {
+        "n": 27,
+        "correct": 9,
+        "accuracy": 0.3333333333333333
+      },
+      "flood": {
+        "n": 25,
+        "correct": 5,
+        "accuracy": 0.2
+      },
+      "hurricane": {
+        "n": 29,
+        "correct": 18,
+        "accuracy": 0.6206896551724138
+      },
+      "tornado": {
+        "n": 29,
+        "correct": 3,
+        "accuracy": 0.10344827586206896
+      },
+      "tsunami": {
+        "n": 26,
+        "correct": 2,
+        "accuracy": 0.07692307692307693
+      },
+      "volcano": {
+        "n": 13,
+        "correct": 0,
+        "accuracy": 0.0
+      }
+    }
+  }
+}

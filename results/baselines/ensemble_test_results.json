@@ -1,0 +1,45 @@
+{
+    "weights": {
+        "baseline_a": 0.4410428481472666,
+        "baseline_b": 0.42680553345558847,
+        "baseline_c": 0.13215161839714498
+    },
+    "baseline_a_macro_f1": 0.7021385949588375,
+    "baseline_b_macro_f1": 0.679472842242077,
+    "baseline_c_macro_f1": 0.2103848912927507,
+    "ensemble_accuracy": 0.716767189384801,
+    "ensemble_macro_f1": 0.6773063654831432,
+    "ensemble_per_class_f1": {
+        "no-damage": 0.8156357042111626,
+        "minor-damage": 0.4648772130211308,
+        "major-damage": 0.6097318768619663,
+        "destroyed": 0.8189806678383128
+    },
+    "ensemble_variance_score": 0.14907973556866944,
+    "ensemble_confusion_matrix": [
+        [
+            2024,
+            614,
+            122,
+            32
+        ],
+        [
+            102,
+            407,
+            79,
+            4
+        ],
+        [
+            33,
+            121,
+            307,
+            22
+        ],
+        [
+            12,
+            17,
+            16,
+            233
+        ]
+    ]
+}

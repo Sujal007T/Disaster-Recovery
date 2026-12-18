@@ -1,0 +1,549 @@
+{
+  "parser_sha256": "162f139d24805e47635925442ef505fbfa4249825eeff6ff6b207a17f26b1e43",
+  "parser_creation_note": "The sentence-aware v2 parser was developed after auditing Condition D's natural language sentence outputs on the benchmark.",
+  "parser_validation_gold_accuracy": 0.9936102236421726,
+  "conditions_dtr_metrics": {
+    "A": {
+      "condition": "A",
+      "n_samples": 200,
+      "correct": 18,
+      "accuracy": 0.09,
+      "exact_95_ci": [
+        0.05421425445606032,
+        0.13850820847379622
+      ],
+      "unparseable_count": 163,
+      "unparseable_rate": 0.815,
+      "macro_f1": 0.1311413405815683,
+      "per_class_accuracy": {
+        "earthquake": {
+          "n": 30,
+          "correct": 1,
+          "accuracy": 0.03333333333333333
+        },
+        "explosion": {
+          "n": 21,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "fire": {
+          "n": 27,
+          "correct": 5,
+          "accuracy": 0.18518518518518517
+        },
+        "flood": {
+          "n": 25,
+          "correct": 8,
+          "accuracy": 0.32
+        },
+        "hurricane": {
+          "n": 29,
+          "correct": 2,
+          "accuracy": 0.06896551724137931
+        },
+        "tornado": {
+          "n": 29,
+          "correct": 2,
+          "accuracy": 0.06896551724137931
+        },
+        "tsunami": {
+          "n": 26,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "volcano": {
+          "n": 13,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "old_parser_accuracy": 0.27,
+      "parser_diffs_count": 170
+    },
+    "B": {
+      "condition": "B",
+      "n_samples": 200,
+      "correct": 97,
+      "accuracy": 0.485,
+      "exact_95_ci": [
+        0.4139148296150274,
+        0.556536364250813
+      ],
+      "unparseable_count": 2,
+      "unparseable_rate": 0.01,
+      "macro_f1": 0.4835023142735909,
+      "per_class_accuracy": {
+        "earthquake": {
+          "n": 30,
+          "correct": 8,
+          "accuracy": 0.26666666666666666
+        },
+        "explosion": {
+          "n": 21,
+          "correct": 4,
+          "accuracy": 0.19047619047619047
+        },
+        "fire": {
+          "n": 27,
+          "correct": 19,
+          "accuracy": 0.7037037037037037
+        },
+        "flood": {
+          "n": 25,
+          "correct": 24,
+          "accuracy": 0.96
+        },
+        "hurricane": {
+          "n": 29,
+          "correct": 9,
+          "accuracy": 0.3103448275862069
+        },
+        "tornado": {
+          "n": 29,
+          "correct": 18,
+          "accuracy": 0.6206896551724138
+        },
+        "tsunami": {
+          "n": 26,
+          "correct": 13,
+          "accuracy": 0.5
+        },
+        "volcano": {
+          "n": 13,
+          "correct": 2,
+          "accuracy": 0.15384615384615385
+        }
+      },
+      "old_parser_accuracy": 0.485,
+      "parser_diffs_count": 0
+    },
+    "C": {
+      "condition": "C",
+      "n_samples": 200,
+      "correct": 87,
+      "accuracy": 0.435,
+      "exact_95_ci": [
+        0.3652170691696515,
+        0.5067387921875275
+      ],
+      "unparseable_count": 3,
+      "unparseable_rate": 0.015,
+      "macro_f1": 0.40617563216353536,
+      "per_class_accuracy": {
+        "earthquake": {
+          "n": 30,
+          "correct": 3,
+          "accuracy": 0.1
+        },
+        "explosion": {
+          "n": 21,
+          "correct": 4,
+          "accuracy": 0.19047619047619047
+        },
+        "fire": {
+          "n": 27,
+          "correct": 19,
+          "accuracy": 0.7037037037037037
+        },
+        "flood": {
+          "n": 25,
+          "correct": 23,
+          "accuracy": 0.92
+        },
+        "hurricane": {
+          "n": 29,
+          "correct": 6,
+          "accuracy": 0.20689655172413793
+        },
+        "tornado": {
+          "n": 29,
+          "correct": 17,
+          "accuracy": 0.5862068965517241
+        },
+        "tsunami": {
+          "n": 26,
+          "correct": 15,
+          "accuracy": 0.5769230769230769
+        },
+        "volcano": {
+          "n": 13,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "old_parser_accuracy": 0.435,
+      "parser_diffs_count": 0
+    },
+    "D": {
+      "condition": "D",
+      "n_samples": 200,
+      "correct": 120,
+      "accuracy": 0.6,
+      "exact_95_ci": [
+        0.5285356727970459,
+        0.6684537362643607
+      ],
+      "unparseable_count": 8,
+      "unparseable_rate": 0.04,
+      "macro_f1": 0.52824105027946,
+      "per_class_accuracy": {
+        "earthquake": {
+          "n": 30,
+          "correct": 14,
+          "accuracy": 0.4666666666666667
+        },
+        "explosion": {
+          "n": 21,
+          "correct": 3,
+          "accuracy": 0.14285714285714285
+        },
+        "fire": {
+          "n": 27,
+          "correct": 27,
+          "accuracy": 1.0
+        },
+        "flood": {
+          "n": 25,
+          "correct": 19,
+          "accuracy": 0.76
+        },
+        "hurricane": {
+          "n": 29,
+          "correct": 26,
+          "accuracy": 0.896551724137931
+        },
+        "tornado": {
+          "n": 29,
+          "correct": 21,
+          "accuracy": 0.7241379310344828
+        },
+        "tsunami": {
+          "n": 26,
+          "correct": 10,
+          "accuracy": 0.38461538461538464
+        },
+        "volcano": {
+          "n": 13,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "old_parser_accuracy": 0.195,
+      "parser_diffs_count": 166
+    },
+    "O": {
+      "condition": "O",
+      "n_samples": 200,
+      "correct": 88,
+      "accuracy": 0.44,
+      "exact_95_ci": [
+        0.37005557933904365,
+        0.5117497309253033
+      ],
+      "unparseable_count": 2,
+      "unparseable_rate": 0.01,
+      "macro_f1": 0.4190260650075972,
+      "per_class_accuracy": {
+        "earthquake": {
+          "n": 30,
+          "correct": 5,
+          "accuracy": 0.16666666666666666
+        },
+        "explosion": {
+          "n": 21,
+          "correct": 5,
+          "accuracy": 0.23809523809523808
+        },
+        "fire": {
+          "n": 27,
+          "correct": 19,
+          "accuracy": 0.7037037037037037
+        },
+        "flood": {
+          "n": 25,
+          "correct": 23,
+          "accuracy": 0.92
+        },
+        "hurricane": {
+          "n": 29,
+          "correct": 9,
+          "accuracy": 0.3103448275862069
+        },
+        "tornado": {
+          "n": 29,
+          "correct": 12,
+          "accuracy": 0.41379310344827586
+        },
+        "tsunami": {
+          "n": 26,
+          "correct": 15,
+          "accuracy": 0.5769230769230769
+        },
+        "volcano": {
+          "n": 13,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "old_parser_accuracy": 0.44,
+      "parser_diffs_count": 0
+    },
+    "D_shuffled": {
+      "condition": "D_shuffled",
+      "n_samples": 200,
+      "correct": 54,
+      "accuracy": 0.27,
+      "exact_95_ci": [
+        0.20980333746614446,
+        0.3371525906875018
+      ],
+      "unparseable_count": 5,
+      "unparseable_rate": 0.025,
+      "macro_f1": 0.203949261124805,
+      "per_class_accuracy": {
+        "earthquake": {
+          "n": 30,
+          "correct": 8,
+          "accuracy": 0.26666666666666666
+        },
+        "explosion": {
+          "n": 21,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "fire": {
+          "n": 27,
+          "correct": 18,
+          "accuracy": 0.6666666666666666
+        },
+        "flood": {
+          "n": 25,
+          "correct": 6,
+          "accuracy": 0.24
+        },
+        "hurricane": {
+          "n": 29,
+          "correct": 16,
+          "accuracy": 0.5517241379310345
+        },
+        "tornado": {
+          "n": 29,
+          "correct": 4,
+          "accuracy": 0.13793103448275862
+        },
+        "tsunami": {
+          "n": 26,
+          "correct": 2,
+          "accuracy": 0.07692307692307693
+        },
+        "volcano": {
+          "n": 13,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "old_parser_accuracy": 0.19,
+      "parser_diffs_count": 159
+    },
+    "D_blank": {
+      "condition": "D_blank",
+      "n_samples": 200,
+      "correct": 55,
+      "accuracy": 0.275,
+      "exact_95_ci": [
+        0.21437741524309462,
+        0.3424254186240436
+      ],
+      "unparseable_count": 1,
+      "unparseable_rate": 0.005,
+      "macro_f1": 0.1790034941210753,
+      "per_class_accuracy": {
+        "earthquake": {
+          "n": 30,
+          "correct": 20,
+          "accuracy": 0.6666666666666666
+        },
+        "explosion": {
+          "n": 21,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "fire": {
+          "n": 27,
+          "correct": 7,
+          "accuracy": 0.25925925925925924
+        },
+        "flood": {
+          "n": 25,
+          "correct": 5,
+          "accuracy": 0.2
+        },
+        "hurricane": {
+          "n": 29,
+          "correct": 21,
+          "accuracy": 0.7241379310344828
+        },
+        "tornado": {
+          "n": 29,
+          "correct": 1,
+          "accuracy": 0.034482758620689655
+        },
+        "tsunami": {
+          "n": 26,
+          "correct": 1,
+          "accuracy": 0.038461538461538464
+        },
+        "volcano": {
+          "n": 13,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "old_parser_accuracy": 0.195,
+      "parser_diffs_count": 167
+    }
+  },
+  "paired_tests_d_vs_others": [
+    {
+      "contrast": "D vs B",
+      "mean_diff": 0.115,
+      "bootstrap_95_ci": [
+        0.03,
+        0.195
+      ],
+      "mcnemar_p": 0.006741447363103123,
+      "mcnemar_p_holm_adj": 0.006741447363103123,
+      "significant_at_05": true
+    },
+    {
+      "contrast": "D vs C",
+      "mean_diff": 0.165,
+      "bootstrap_95_ci": [
+        0.09,
+        0.24
+      ],
+      "mcnemar_p": 2.7191876822818543e-05,
+      "mcnemar_p_holm_adj": 8.157563046845563e-05,
+      "significant_at_05": true
+    },
+    {
+      "contrast": "D vs O",
+      "mean_diff": 0.16,
+      "bootstrap_95_ci": [
+        0.08,
+        0.235
+      ],
+      "mcnemar_p": 0.0001014771231679886,
+      "mcnemar_p_holm_adj": 0.0002029542463359772,
+      "significant_at_05": true
+    },
+    {
+      "contrast": "D vs D_shuffled",
+      "mean_diff": 0.33,
+      "bootstrap_95_ci": [
+        0.255,
+        0.415
+      ],
+      "mcnemar_p": 1.647020623262653e-14,
+      "mcnemar_p_holm_adj": 8.235103116313264e-14,
+      "significant_at_05": true
+    },
+    {
+      "contrast": "D vs D_blank",
+      "mean_diff": 0.325,
+      "bootstrap_95_ci": [
+        0.24,
+        0.41
+      ],
+      "mcnemar_p": 3.61778074860062e-12,
+      "mcnemar_p_holm_adj": 1.447112299440248e-11,
+      "significant_at_05": true
+    }
+  ],
+  "prior_baselines": {
+    "training_frequency_prior": {
+      "correct": 54,
+      "accuracy": 0.27,
+      "exact_95_ci": [
+        0.20980333746614446,
+        0.3371525906875018
+      ]
+    },
+    "uniform_random_choice": {
+      "correct": 45,
+      "accuracy": 0.225,
+      "exact_95_ci": [
+        0.1691025471294478,
+        0.2892396059689772
+      ],
+      "theoretical_chance": 0.2
+    }
+  },
+  "donor_audit_summary": {
+    "total_samples": 200,
+    "donors_sharing_gold_type": 27,
+    "pct_sharing_gold_type": 13.5
+  },
+  "caption_disaster_section_metrics": {
+    "B": {
+      "condition": "B",
+      "n_samples": 200,
+      "disaster_section_matches": 43,
+      "accuracy": 0.215,
+      "exact_95_ci": [
+        0.16018169533233634,
+        0.27847104388405586
+      ]
+    },
+    "C": {
+      "condition": "C",
+      "n_samples": 200,
+      "disaster_section_matches": 49,
+      "accuracy": 0.245,
+      "exact_95_ci": [
+        0.18708412607600095,
+        0.31063986586195524
+      ]
+    },
+    "D": {
+      "condition": "D",
+      "n_samples": 200,
+      "disaster_section_matches": 100,
+      "accuracy": 0.5,
+      "exact_95_ci": [
+        0.42865843090681216,
+        0.5713415690931878
+      ]
+    },
+    "D_shuffled": {
+      "condition": "D_shuffled",
+      "n_samples": 200,
+      "disaster_section_matches": 33,
+      "accuracy": 0.165,
+      "exact_95_ci": [
+        0.1163831199581074,
+        0.2238434677118207
+      ]
+    },
+    "D_blank": {
+      "condition": "D_blank",
+      "n_samples": 200,
+      "disaster_section_matches": 20,
+      "accuracy": 0.1,
+      "exact_95_ci": [
+        0.06215936625406614,
+        0.15021278786775574
+      ]
+    },
+    "K": {
+      "condition": "K",
+      "n_samples": 200,
+      "disaster_section_matches": 18,
+      "accuracy": 0.09,
+      "exact_95_ci": [
+        0.05421425445606032,
+        0.13850820847379622
+      ]
+    }
+  }
+}
