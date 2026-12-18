@@ -1,4 +1,4 @@
-# disaSense_project
+# DisaSense_project
 
 ## Project Objective
 This B.Tech minor project aims to perform disaster damage assessment using a Vision-Language Model. By analyzing satellite imagery and related data, the goal is to categorize and evaluate the extent of damage across different regions.
